@@ -1,12 +1,7 @@
-users ||--o{ articles: ""
+erDiagram
 
 users {
   string name
   string email
   integer age
-}
-
-articles {
-  string title
-  text text
 }
